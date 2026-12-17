@@ -1,4 +1,4 @@
-/* Reset & Pengaturan Dasar */
+/* Reset & Base Styles */
 * {
     margin: 0;
     padding: 0;
@@ -64,7 +64,7 @@ header h1 {
     opacity: 0.95;
 }
 
-/* Navigasi */
+/* Navigation */
 nav {
     background-color: #172554;
     position: sticky;
@@ -92,7 +92,7 @@ nav ul li a:hover {
     background-color: #2563eb;
 }
 
-/* Konten Utama & Kartu */
+/* Main Content & Cards */
 main {
     padding: 30px 0;
 }
@@ -112,7 +112,7 @@ main {
     margin-bottom: 20px;
 }
 
-/* Pengaturan 2 Kolom (Teks & Media) */
+/* 2-Column Layout (Text & Media) */
 .content-grid {
     display: grid;
     grid-template-columns: 1fr 1fr;
@@ -130,7 +130,7 @@ main {
     margin-bottom: 8px;
 }
 
-/* Pengaturan Kolom Foto & Video */
+/* Photo & Video Column */
 .media-col {
     background: #f9fafb;
     padding: 10px;
@@ -155,7 +155,7 @@ main {
     margin-top: 8px;
 }
 
-/* Galeri 3 Kolom untuk Fasilitas */
+/* 3-Column Gallery for Majors */
 .gallery-grid {
     display: grid;
     grid-template-columns: repeat(3, 1fr);
@@ -198,7 +198,7 @@ footer p + p {
     margin-top: 4px;
 }
 
-/* Responsif untuk Layar HP */
+/* Responsive Layout for Mobile */
 @media (max-width: 768px) {
     .header-content {
         flex-direction: column;
